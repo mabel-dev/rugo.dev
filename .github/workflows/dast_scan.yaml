@@ -9,7 +9,8 @@ name: DAST Scan
 on:
   schedule:
     # Same minute as security_scan.yaml (sha256 of the repo name mod 60), an hour later.
-    - cron: '56 6 * * *'
+    # Weekly (Mondays), like the other scans (Actions minutes, 2026-12-13).
+    - cron: '56 6 * * 1'
   workflow_dispatch:
 
 permissions: {}
